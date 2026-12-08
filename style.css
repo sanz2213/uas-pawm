@@ -1,0 +1,223 @@
+/* CSS Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header dan menu */
+header {
+    background-color: navy;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+nav a:hover {
+    color: #aee8ff;
+    text-decoration: underline;
+}
+
+/* Bagian utama */
+#home {
+    background-color: #dceefa;
+    padding: 55px 7%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+#home div {
+    flex: 1;
+}
+
+#home h2 {
+    font-size: 34px;
+    color: navy;
+    margin-bottom: 12px;
+}
+
+#home p {
+    margin-bottom: 22px;
+}
+
+#home img {
+    width: 42%;
+    border-radius: 8px;
+}
+
+.tombol, button {
+    display: inline-block;
+    background-color: navy;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.tombol:hover, button:hover {
+    background-color: #263f78;
+}
+
+/* Isi halaman dan kartu layanan */
+section {
+    padding: 40px 7%;
+    text-align: center;
+}
+
+section h2 {
+    color: navy;
+    margin-bottom: 18px;
+}
+
+.layanan {
+    display: flex;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.kartu {
+    background-color: white;
+    padding: 22px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    flex: 1;
+    box-shadow: 0 2px 6px #00000012;
+}
+
+.kartu h3 {
+    color: navy;
+    margin-bottom: 8px;
+}
+
+.kartu:hover {
+    background-color: #eef6fc;
+}
+
+.isi {
+    max-width: 850px;
+    margin: auto;
+    text-align: left;
+}
+
+.isi p {
+    margin-bottom: 15px;
+}
+
+.tengah {
+    margin-top: 25px;
+}
+
+/* Form */
+form {
+    background-color: white;
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media screen and (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    #home {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 5%;
+    }
+
+    #home h2 {
+        font-size: 25px;
+    }
+
+    #home img {
+        width: 100%;
+    }
+
+    .layanan {
+        flex-direction: column;
+    }
+
+    section {
+        padding: 30px 5%;
+    }
+
+    form {
+        width: 100%;
+        padding: 15px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+    }
+}
